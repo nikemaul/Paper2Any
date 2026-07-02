@@ -32,7 +32,7 @@ docstring-parser==0.15
 pydantic==2.12.5
 nltk==3.9.2
 colorama==0.4.6
-gradio==6.5.1
+gradio==6.15.0
 
 # text2sql
 func_timeout==4.3.5
