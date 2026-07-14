@@ -25,7 +25,7 @@ docstring_parser
 pydantic
 nltk
 colorama
-gradio==5.49.1
+gradio==6.15.1
 
 # text2sql
 func_timeout
