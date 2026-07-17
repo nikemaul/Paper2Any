@@ -3,7 +3,7 @@ open-dataflow
 numpy<2.0.0
 datasets<=3.2
 scipy
-torch==2.7.1+cu126
+torch==2.12.1+cu126
 torchaudio==2.7.1+cu126
 torchvision==0.22.1+cu126
 --extra-index-url https://download.pytorch.org/whl/cu126
