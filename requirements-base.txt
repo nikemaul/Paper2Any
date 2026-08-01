@@ -30,7 +30,7 @@ pytest==9.0.2
 rich==14.3.2
 docstring-parser==0.15
 pydantic==2.12.5
-nltk==3.9.2
+nltk==3.10.0
 colorama==0.4.6
 gradio==6.5.1
 
